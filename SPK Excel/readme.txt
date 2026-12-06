@@ -1,1 +1,4 @@
-Demikian materi mengenai Sistem Pendukung Keputusan yang dapat saya sampaikan. Semoga bermanfaat dan menambah wawasan kita semua. Saya Fajar Irwansyah dari Program Studi Teknik Informatika sore, memohon maaf apabila ada kekurangan dalam penyampaian. Terima kasih atas perhatiannya
+Tugas Sistem Pendukung Keputusan diexcel
+Semoga bermanfaat dan menambah wawasan kita semua yang melihat ini
+Saya Fajar Irwansyah dari Program Studi Teknik Informatika sore 
+Terima kasih atas perhatiannya
